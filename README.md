@@ -49,6 +49,7 @@
 <p align="center">
   <a href="https://github.com/aadityamathur1928-ctrl/online-retail-sales-analysis"><img src="https://github-readme-stats.vercel.app/api/pin/?username=aadityamathur1928-ctrl&repo=online-retail-sales-analysis&theme=dark&hide_border=true" alt="Online Retail Sales Analysis" /></a>
   <a href="https://github.com/aadityamathur1928-ctrl/ledger-credmaya"><img src="https://github-readme-stats.vercel.app/api/pin/?username=aadityamathur1928-ctrl&repo=ledger-credmaya&theme=dark&hide_border=true" alt="Ledger Credmaya" /></a>
+  <a href="https://github.com/aadityamathur1928-ctrl/moon-poker"><img src="https://github-readme-stats.vercel.app/api/pin/?username=aadityamathur1928-ctrl&repo=moon-poker&theme=dark&hide_border=true" alt="Moon Poker" /></a>
 </p>
 
 
@@ -59,6 +60,11 @@
 - Seasonal peak in **Nov 2011 (£1,156,205.61)**; United Kingdom = **81.97%** of revenue
 - SQL business questions, top products/basket insights, and **RFM customer segmentation** for all 4,338 customers
 - Built in public with small daily commits — the habit matters more than the streak
+
+### Moon Poker — multiplayer browser poker game
+
+- Next.js + React poker tables (lobby, rooms, drills, hand review, profiles) with a custom Node/WebSocket game server
+- LiveKit voice/video at the table, Google/email auth, bots and re-buys — plus custom sounds and card-table art
 
 ### Daily habit
 
