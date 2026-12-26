@@ -4,7 +4,7 @@
   <img src="https://img.shields.io/badge/COLLEGE-DTU-6d28d9?style=for-the-badge&labelColor=555555" alt="College" />
 </p>
 
-<h3 align="center">DTU student building data projects daily — Python, SQL and business insights from real transaction data</h3>
+<h3 align="center">Online Retail Sales Analysis</h3>
 
 <p align="center">
   <a href="https://github.com/aadityamathur1928-ctrl/online-retail-sales-analysis"><img src="https://img.shields.io/badge/ONLINE_RETAIL_PROJECT-0e7c7b?style=for-the-badge" alt="Online Retail Project" /></a>
