@@ -38,8 +38,8 @@
   <img src="https://streak-stats.demolab.com/?user=aadityamathur1928-ctrl&theme=dark&hide_border=true&border_radius=10" alt="GitHub streak" />
 </p>
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aadityamathur1928-ctrl&layout=compact&theme=dark&hide_border=true" alt="Most used languages" />
-  <img src="https://github-readme-stats.vercel.app/api?username=aadityamathur1928-ctrl&show_icons=true&theme=dark&hide_border=true" alt="GitHub stats" />
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=aadityamathur1928-ctrl&layout=compact&theme=dark&hide_border=true" alt="Most used languages" />
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=aadityamathur1928-ctrl&show_icons=true&theme=dark&hide_border=true" alt="GitHub stats" />
 </p>
 
 ---
@@ -47,9 +47,9 @@
 <h2 align="center">Featured Projects</h2>
 
 <p align="center">
-  <a href="https://github.com/aadityamathur1928-ctrl/online-retail-sales-analysis"><img src="https://github-readme-stats.vercel.app/api/pin/?username=aadityamathur1928-ctrl&repo=online-retail-sales-analysis&theme=dark&hide_border=true" alt="Online Retail Sales Analysis" /></a>
-  <a href="https://github.com/aadityamathur1928-ctrl/ledger-credmaya"><img src="https://github-readme-stats.vercel.app/api/pin/?username=aadityamathur1928-ctrl&repo=ledger-credmaya&theme=dark&hide_border=true" alt="Ledger Credmaya" /></a>
-  <a href="https://github.com/aadityamathur1928-ctrl/moon-poker"><img src="https://github-readme-stats.vercel.app/api/pin/?username=aadityamathur1928-ctrl&repo=moon-poker&theme=dark&hide_border=true" alt="Moon Poker" /></a>
+  <a href="https://github.com/aadityamathur1928-ctrl/online-retail-sales-analysis"><img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=aadityamathur1928-ctrl&repo=online-retail-sales-analysis&theme=dark&hide_border=true" alt="Online Retail Sales Analysis" /></a>
+  <a href="https://github.com/aadityamathur1928-ctrl/ledger-credmaya"><img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=aadityamathur1928-ctrl&repo=ledger-credmaya&theme=dark&hide_border=true" alt="Ledger Credmaya" /></a>
+  <a href="https://github.com/aadityamathur1928-ctrl/moon-poker"><img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=aadityamathur1928-ctrl&repo=moon-poker&theme=dark&hide_border=true" alt="Moon Poker" /></a>
 </p>
 
 
