@@ -60,7 +60,3 @@
 
 - Next.js + React poker tables (lobby, rooms, drills, hand review, profiles) with a custom Node/WebSocket game server
 - LiveKit voice/video at the table, Google/email auth, bots and re-buys — plus custom sounds and card-table art
-
-### Daily habit
-
-> **4 commits a day: small, real steps — cleaning, one query, one chart, one insight at a time.**
