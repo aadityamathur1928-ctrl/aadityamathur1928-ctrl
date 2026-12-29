@@ -6,11 +6,6 @@
 
 <h3 align="center">Online Retail Sales Analysis</h3>
 
-<p align="center">
-  <a href="https://github.com/aadityamathur1928-ctrl/online-retail-sales-analysis"><img src="https://img.shields.io/badge/ONLINE_RETAIL_PROJECT-0e7c7b?style=for-the-badge" alt="Online Retail Project" /></a>
-  <a href="https://github.com/aadityamathur1928-ctrl/ledger-credmaya"><img src="https://img.shields.io/badge/LEDGER_CREDMAYA-181717?style=for-the-badge&logo=github&logoColor=white" alt="Ledger Credmaya" /></a>
-</p>
-
 ---
 
 <h2 align="center">Tech Stack &amp; Skills</h2>
